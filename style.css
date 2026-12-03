@@ -1,0 +1,7 @@
+.main {
+    border-radius: 25px;
+}
+
+body {
+    background: #ffffff url(/assets/background.png) center center/cover no-repeat;
+}
