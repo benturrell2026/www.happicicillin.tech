@@ -1,5 +1,7 @@
 .main {
+    display: grid;
     border-radius: 25px;
+
 }
 
 body {
